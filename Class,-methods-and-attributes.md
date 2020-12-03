@@ -1,6 +1,3 @@
-
-Files
-=======
 All the project classes are in files with the same name without uppercase
 
 ## Vector
