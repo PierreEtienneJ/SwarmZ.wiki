@@ -98,6 +98,13 @@ it is a class inherited from threadind.Thread
 	-center:Vector
 	-radius:float
 	-zoom:float
+        -clock:pygame.Clock
+        -maintien_clique_gauche:bool
+        -position_souris_avant:Vector
+        -maintien_clique_droit:bool
+        -new_clique_Object:list(Vector)
+        -self.pos_souris:tuple
+        -displayRadar:bool
 
 ### Methods :
 	-process_event(pygame.event)->None
